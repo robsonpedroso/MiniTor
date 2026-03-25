@@ -1,0 +1,35 @@
+# Build artifacts
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs/temp
+*.log
+*.tmp
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+
+# Windows/Microsoft WebView/VS caches (best-effort)
+*.cache
+
+# Local environment files (if any)
+.env
+

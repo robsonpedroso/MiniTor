@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="MiniTor.Directory/MiniTor.Directory.csproj" />
+  <Project Path="MiniTor.Node/MiniTor.Node.csproj" />
+  <Project Path="MiniTor.Proxy/MiniTor.Proxy.csproj" />
+  <Project Path="MiniTor.Shared/MiniTor.Shared.csproj" />
+  <Project Path="MiniTor.UI/MiniTor.UI.csproj" Id="cf0945e8-edd1-4473-83e3-e490e804bfda" />
+</Solution>
